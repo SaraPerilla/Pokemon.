@@ -1,0 +1,41 @@
+body{
+            background-color: rgb(192, 192, 192);
+        }
+        h1{
+            color: rgb(180, 162, 2);
+            background-color: rgb(68, 68, 68);
+            padding:  15px;
+            margin-left: 850px;
+            display: inline-block;
+            font-size: 50px;
+            
+        }
+        p{
+            color: rgb(180, 162, 2);
+            display: inline-block;
+            font-size: x-large;
+            
+        }
+        a{
+            color: rgb(70, 69, 69);
+            font-style: oblique;
+        }
+        a:hover{
+            color: rgb(255, 1, 1);
+        }
+        ul > li{
+         color: rgb(68, 68, 68);
+         line-height: 30px;
+         margin-left: 810px;
+         font-size: x-large;
+         
+        }
+        nav.imagen{
+            background-color: rgb(68, 68, 68);
+            padding: 20px;
+            margin-left: 400px;
+            margin-right: 400px;
+        }
+        img{
+            padding-left: 310px;
+        }
